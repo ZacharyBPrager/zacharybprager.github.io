@@ -1,15 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <style>
-    rect { fill: #111111; }
-    text { fill: #fafafa; }
+    path { fill: none; stroke: #111111; stroke-width: 5; stroke-linecap: square; stroke-linejoin: miter; }
     @media (prefers-color-scheme: dark) {
-      rect { fill: #f5f5f5; }
-      text { fill: #0d0d0d; }
+      path { stroke: #f5f5f5; }
     }
   </style>
-  <rect width="64" height="64" rx="12"/>
-  <text x="32" y="42" text-anchor="middle"
-        font-family="ui-monospace, Consolas, monospace"
-        font-size="28" font-weight="700">ZP</text>
+  <!-- Z -->
+  <path d="M10 18 H28 L10 46 H28"/>
+  <!-- P -->
+  <path d="M36 46 V18 H46 A8 8 0 0 1 46 34 H36"/>
 </svg>
 <!-- END OF FILE -->
