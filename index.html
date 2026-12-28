@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zachary Prager | Mechanical Engineering</title>
+  <meta name="description" content="Portfolio of Zachary Prager, mechanical engineering student at the University of Florida.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <header class="nav">
+    <a href="#top" class="nav-name">Z. Prager</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="resume.pdf" target="_blank">Resume</a>
+    </nav>
+    <button id="theme-toggle" aria-label="Toggle dark mode">◐</button>
+  </header>
+
+  <main id="top">
+
+    <!-- INTRO -->
+    <section class="hero">
+      <h1>Zachary Prager</h1>
+      <p class="headline">Mechanical engineering student at UF. CAD, additive manufacturing, and embedded hardware.</p>
+       <p class="contact">
+        <a href="mailto:zprager@ufl.edu">zprager@ufl.edu</a> ·
+        <a href="tel:+17862955642">(786) 295-5642</a> ·
+        <a href="https://www.linkedin.com/in/zachary-prager-1a0a4a217/" target="_blank">LinkedIn</a> ·
+        <a href="https://github.com/ZacharyBPrager" target="_blank">GitHub</a>
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="images/oreo-1.jpg" alt="OREO robot CAD assembly">
+          <img src="images/oreo-2.jpg" alt="Redesigned wheel and motor holder">
+        </div>
+        <div class="project-info">
+          <h3>OREO Robot <span class="tag">In Progress</span></h3>
+          <p class="meta">IAM3D Design Team · Fusion360 · DFM</p>
+          <ul>
+            <li>Designed the lid, motor holder, wheel, and shell to tolerance and DFM requirements.</li>
+            <li>Introduced mechanisms across iterations to prevent internal cable twisting and sag.</li>
+            <li>Led the team through brainstorming and design iterations as Lead Mechanical Engineer.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="images/prusa-1.jpg" alt="Rebuilt Prusa MK3S">
+          <img src="images/prusa-2.jpg" alt="Input shaping results in Klipper">
+        </div>
+        <div class="project-info">
+          <h3>3D Printer Modification &amp; Calibration</h3>
+          <p class="meta">Oct 2024 – Present · Klipper · Raspberry Pi · ADXL345</p>
+          <ul>
+            <li>Disassembled, co-repaired, and reassembled a Prusa MK3S from scratch.</li>
+            <li>Modded it with Klipper, an ADXL345 accelerometer, a Pi Zero 2W, a TZ V6 2.0 hotend, and a custom ABS duct.</li>
+            <li>Tuned flow, Z-offset, bed leveling, extrusion multiplier, and input shaping; fixed thermal runaway, belt tension, and fan wiring faults.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="images/fume-1.jpg" alt="Solder fume extractor circuit">
+        </div>
+        <div class="project-info">
+          <h3>Solder Fume Extractor <span class="tag">In Progress</span></h3>
+          <p class="meta">Dec 2026 – Present · Arduino · PWM · Fusion360</p>
+          <ul>
+            <li>Designed an Arduino circuit and program to control a fan via PWM, with extraction speed shown on an LCD.</li>
+            <li>Currently modeling a Fusion360 enclosure for the fan and electronics, optimizing airflow.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="gallery">
+          <img src="images/watering-1.jpg" alt="Automatic watering system circuit">
+        </div>
+        <div class="project-info">
+          <h3>Automatic Watering System</h3>
+          <p class="meta">Nov 2026 · Tinkercad · Arduino (C++)</p>
+          <ul>
+            <li>Designed a circuit using a servo, moisture data, and other sensor data to dispense water automatically.</li>
+            <li>Coded in Arduino IDE (C++); displayed moisture, light, and servo state on an LCD.</li>
+            <li>Fine-tuned servo timing to dispense water evenly and prevent leakage, improving system efficiency.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project project-small">
+        <div class="gallery">
+          <img src="images/pen-1.jpg" alt="Candy cane pen chassis">
+        </div>
+        <div class="project-info">
+          <h3>Candy Cane Pen Chassis</h3>
+          <p class="meta">Nov 2024 · Fusion360</p>
+          <ul>
+            <li>Custom-designed a chassis for the Pilot G2 pen, iterating on tolerances, supports, and overhangs for smooth print surfaces.</li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="exp-item">
+        <h3>Lead Mechanical Engineer, OREO Design Team — IAM3D</h3>
+        <p class="meta">August 2026 – Present</p>
+        <ul>
+          <li>Worked on the mechanical side of a semi-autonomous, Roomba-style robot with speech-to-speech and sensing capabilities.</li>
+          <li>Worked with the Project Manager to reorganize meeting structure, increasing team output and retention.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <h3>Build Team Member, The Society of PC Building @ UF (SPCB)</h3>
+        <p class="meta">August 2026 – Present</p>
+        <ul>
+          <li>Led members through build exercises, teaching them to build computers from scratch.</li>
+          <li>Gave 3D printing advice for a club build and troubleshot failed prints.</li>
+          <li>Took inventory of $15,000+ worth of builds and loose parts.</li>
+          <li>Inducted into Blue Leaders, a leadership mentee program within SPCB.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div>
+          <h4>CAD</h4>
+          <p>Fusion360, Onshape, SolidWorks (CSWA in progress)</p>
+        </div>
+        <div>
+          <h4>Additive Manufacturing</h4>
+          <p>FDM printing (PLA, PETG, ABS, TPU), Orca/Prusa/Bambu slicers, Klipper/Mainsail/Moonraker, DfAM, printer assembly &amp; calibration</p>
+        </div>
+        <div>
+          <h4>Technology</h4>
+          <p>PC building, Arduino, ESP32, PWM control, soldering</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built by Zachary Prager · <a href="https://github.com/ZacharyBPrager" target="_blank">View source on GitHub</a></p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
