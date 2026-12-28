@@ -6,13 +6,24 @@
   <title>Zachary Prager | Mechanical Engineering</title>
   <meta name="description" content="Portfolio of Zachary Prager, mechanical engineering student at the University of Florida.">
   <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Link preview (texts, LinkedIn, Discord, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zacharybprager.github.io/">
+  <meta property="og:title" content="Zachary Prager | Mechanical Engineering">
+  <meta property="og:description" content="First-year mechanical engineering student at UF. CAD, additive/subtractive manufacturing, mechatronics, and embedded hardware.">
+  <meta property="og:image" content="https://zacharybprager.github.io/images/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+<!-- END -->
 </head>
 <body>
 
   <!-- NAV BAR -->
   <header class="nav">
     <a href="#top" class="nav-name">Zachary Prager</a>
-    <nav>
+      <nav>
+      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
@@ -26,7 +37,7 @@
     <!-- INTRO -->
     <section class="hero">
       <h1>Zachary Prager</h1>
-      <p class="headline">Mechanical engineering student at UF. CAD, additive manufacturing, and embedded hardware.</p>
+      <p class="headline">First-year Mechanical engineering student at UF. 3D Printing for 2 years. Working with tech for 8. Interests: CAD, Additive/Subtractive Manufacturing, Mechatronics, and Embedded Hardware.</p>
        <p class="contact">
         <a href="mailto:zprager@ufl.edu">zprager@ufl.edu</a> ·
         <a href="tel:+17862955642">(786) 295-5642</a> ·
@@ -34,85 +45,102 @@
         <a href="https://github.com/ZacharyBPrager" target="_blank">GitHub</a>
       </p>
     </section>
-
+ 
     <!-- PROJECTS -->
     <section id="projects">
       <h2>Projects</h2>
 
-      <article class="project">
+      <!-- FEATURED -->
+      <article class="project featured">
         <div class="gallery">
           <img src="images/oreo-1.jpg" alt="OREO robot CAD assembly">
           <img src="images/oreo-2.jpg" alt="Redesigned wheel and motor holder">
+          <img src="images/oreo-3.jpg" alt="Cable management iteration">
         </div>
         <div class="project-info">
           <h3>OREO Robot <span class="tag">In Progress</span></h3>
-          <p class="meta">IAM3D Design Team · Fusion360 · DFM</p>
+          <p class="meta">IAM3D · Lead Mechanical Engineer · Fusion360 · DFM</p>
+          <p>A semi-autonomous, Roomba-style robot with speech-to-speech and sensing capabilities.</p>
           <ul>
             <li>Designed the lid, motor holder, wheel, and shell to tolerance and DFM requirements.</li>
             <li>Introduced mechanisms across iterations to prevent internal cable twisting and sag.</li>
-            <li>Led the team through brainstorming and design iterations as Lead Mechanical Engineer.</li>
+            <li>Led the team through brainstorming, design changes, and part iterations.</li>
           </ul>
         </div>
       </article>
 
-      <article class="project">
-        <div class="gallery">
-          <img src="images/prusa-1.jpg" alt="Rebuilt Prusa MK3S">
-          <img src="images/prusa-2.jpg" alt="Input shaping results in Klipper">
-        </div>
-        <div class="project-info">
+      <!-- GRID -->
+      <div class="project-grid">
+
+        <article class="card">
+          <div class="gallery">
+            <img src="images/prusa-1.jpg" alt="Rebuilt Prusa MK3S">
+            <img src="images/prusa-2.jpg" alt="Klipper input shaping results">
+          </div>
           <h3>3D Printer Modification &amp; Calibration</h3>
-          <p class="meta">Oct 2024 – Present · Klipper · Raspberry Pi · ADXL345</p>
-          <ul>
-            <li>Disassembled, co-repaired, and reassembled a Prusa MK3S from scratch.</li>
-            <li>Modded it with Klipper, an ADXL345 accelerometer, a Pi Zero 2W, a TZ V6 2.0 hotend, and a custom ABS duct.</li>
-            <li>Tuned flow, Z-offset, bed leveling, extrusion multiplier, and input shaping; fixed thermal runaway, belt tension, and fan wiring faults.</li>
-          </ul>
-        </div>
-      </article>
+          <p class="meta">Oct 2024 – Present · Klipper · Raspberry Pi</p>
+          <p>Rebuilt a Prusa MK3S from scratch and upgraded it with Klipper firmware.</p>
+          <details>
+            <summary>Details</summary>
+            <ul>
+              <li>Calibrated all 3 of my 3D printers; disassembled, co-repaired, and reassembled a Prusa MK3S.</li>
+              <li>Added an ADXL345 accelerometer, Pi Zero 2W, TZ V6 2.0 hotend, and ABS Delta-P duct.</li>
+              <li>Tuned flow, Z-offset, bed leveling, extrusion multiplier, and input shaping.</li>
+              <li>Fixed thermal runaway, belt tension, and fan wiring faults.</li>
+            </ul>
+          </details>
+        </article>
 
-      <article class="project">
-        <div class="gallery">
-          <img src="images/fume-1.jpg" alt="Solder fume extractor circuit">
-        </div>
-        <div class="project-info">
+        <article class="card">
+          <div class="gallery">
+            <img src="images/fume-1.jpg" alt="Solder fume extractor circuit">
+          </div>
           <h3>Solder Fume Extractor <span class="tag">In Progress</span></h3>
           <p class="meta">Dec 2026 – Present · Arduino · PWM · Fusion360</p>
-          <ul>
-            <li>Designed an Arduino circuit and program to control a fan via PWM, with extraction speed shown on an LCD.</li>
-            <li>Currently modeling a Fusion360 enclosure for the fan and electronics, optimizing airflow.</li>
-          </ul>
-        </div>
-      </article>
+          <p>A PWM-controlled fan with live speed readout on an LCD.</p>
+          <details>
+            <summary>Details</summary>
+            <ul>
+              <li>Designed the Arduino circuit and program for PWM fan control.</li>
+              <li>Modeling a Fusion360 enclosure for the fan and electronics, optimizing airflow.</li>
+            </ul>
+          </details>
+        </article>
 
-      <article class="project">
-        <div class="gallery">
-          <img src="images/watering-1.jpg" alt="Automatic watering system circuit">
-        </div>
-        <div class="project-info">
+        <article class="card">
+          <div class="gallery">
+            <img src="images/watering-1.jpg" alt="Automatic watering system circuit">
+          </div>
           <h3>Automatic Watering System</h3>
-          <p class="meta">Nov 2026 · Tinkercad · Arduino (C++)</p>
-          <ul>
-            <li>Designed a circuit using a servo, moisture data, and other sensor data to dispense water automatically.</li>
-            <li>Coded in Arduino IDE (C++); displayed moisture, light, and servo state on an LCD.</li>
-            <li>Fine-tuned servo timing to dispense water evenly and prevent leakage, improving system efficiency.</li>
-          </ul>
-        </div>
-      </article>
+          <p class="meta">Nov 2026 · Team Project · EGN2020C Final</p>
+          <p>A sensor-driven system that dispenses water using a servo, with an LCD readout.</p>
+          <details>
+            <summary>Details</summary>
+            <ul>
+              <li>Co-designed the circuit in Tinkercad and wrote the code for it using Arduino IDE (C++).</li>
+              <li>Troubleshot the flickering LCD and rewrote code to prevent stalling while letting the servo pause.</li>
+              <li>Fine-tuned servo timing to dispense water evenly and prevent leakage.</li>
+              <li>Advised on CAD concerns like DfAM and fluid pressure.</li>
+            </ul>
+          </details>
+        </article>
 
-      <article class="project project-small">
-        <div class="gallery">
-          <img src="images/pen-1.jpg" alt="Candy cane pen chassis">
-        </div>
-        <div class="project-info">
+        <article class="card">
+          <div class="gallery">
+            <img src="images/pen-1.jpg" alt="Candy cane pen chassis">
+          </div>
           <h3>Candy Cane Pen Chassis</h3>
-          <p class="meta">Nov 2024 · Fusion360</p>
-          <ul>
-            <li>Custom-designed a chassis for the Pilot G2 pen, iterating on tolerances, supports, and overhangs for smooth print surfaces.</li>
-          </ul>
-        </div>
-      </article>
+          <p class="meta">Nov 2024 · Fusion360 · DfAM</p>
+          <p>A custom 3D-printed chassis for the Pilot G2 pen.</p>
+          <details>
+            <summary>Details</summary>
+            <ul>
+              <li>Iterated on tolerances, supports, and overhangs for smooth print surfaces.</li>
+            </ul>
+          </details>
+        </article>
 
+      </div>
     </section>
 
     <!-- EXPERIENCE -->

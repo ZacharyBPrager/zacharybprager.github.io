@@ -59,5 +59,67 @@ document.querySelectorAll(".gallery").forEach((gallery) => {
   gallery.addEventListener("scroll", update);
   update();
 });
+// ========== 3. LIGHTBOX (click to enlarge) ==========
+const box = document.createElement("div");
+box.className = "lightbox";
+box.innerHTML = `
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
+  <img class="lb-img" alt="">
+  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
+  <p class="lb-caption"></p>`;
+document.body.append(box);
+
+const lbImg = box.querySelector(".lb-img");
+const lbCaption = box.querySelector(".lb-caption");
+let photos = [];   // the photos in the gallery that was clicked
+let index = 0;     // which one is showing
+
+const showPhoto = (i) => {
+  index = (i + photos.length) % photos.length;   // wraps around at the ends
+  lbImg.src = photos[index].src;
+  lbImg.alt = photos[index].alt;
+  lbCaption.textContent = `${photos[index].alt} · ${index + 1} / ${photos.length}`;
+};
+
+const openLightbox = (gallery, img) => {
+  photos = [...gallery.querySelectorAll("img")];
+  box.classList.toggle("single", photos.length < 2);   // hide arrows for 1 photo
+  showPhoto(photos.indexOf(img));
+  box.classList.add("open");
+  document.body.style.overflow = "hidden";            // stop page scrolling behind it
+};
+
+const closeLightbox = () => {
+  box.classList.remove("open");
+  document.body.style.overflow = "";
+};
+
+// Clicking any gallery photo opens it
+document.querySelectorAll(".gallery img").forEach((img) => {
+  img.addEventListener("click", () => openLightbox(img.closest(".gallery"), img));
+});
+
+// Buttons
+box.querySelector(".lb-prev").addEventListener("click", () => showPhoto(index - 1));
+box.querySelector(".lb-next").addEventListener("click", () => showPhoto(index + 1));
+box.querySelector(".lb-close").addEventListener("click", closeLightbox);
+box.addEventListener("click", (e) => { if (e.target === box) closeLightbox(); });
+
+// Keyboard
+document.addEventListener("keydown", (e) => {
+  if (!box.classList.contains("open")) return;
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowLeft") showPhoto(index - 1);
+  if (e.key === "ArrowRight") showPhoto(index + 1);
+});
+
+// Swipe on phones (a 50px+ drag counts as a swipe)
+let startX = 0;
+box.addEventListener("touchstart", (e) => (startX = e.touches[0].clientX), { passive: true });
+box.addEventListener("touchend", (e) => {
+  const dx = e.changedTouches[0].clientX - startX;
+  if (Math.abs(dx) > 50 && photos.length > 1) showPhoto(index + (dx < 0 ? 1 : -1));
+});
 
 // ========== END OF FILE ==========
